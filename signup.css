@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: black; /* Dark background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+section {
+  display: flex;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+.left {
+  flex: 1;
+  background: url('./skull.jpg') center center/cover no-repeat;
+  min-height: 500px;
+}
+
+.right {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 300px;
+  text-align: center;
+}
+
+.form-container h2 {
+  color: #ff4d4d;
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: rgba(255,255,255,0.9);
+  font-size: 1rem;
+}
+
+form button {
+  padding: 12px;
+  background: #ff4d4d;
+  border: none;
+  border-radius: 5px;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+form button:hover {
+  background: #009999;
+  color: #fff;
+}
+
+.links {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: #ff4d4d;
+}
+
+.back-btn i {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 1.3rem;
+ color: white;
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+  border-radius: 50%;
+  border: 1px solid;
+  transition: all 0.3s;
+}
+
+.back-btn i:hover {
+  color: #fff;
+  
+  
+}
